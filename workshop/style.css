@@ -1,0 +1,296 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fff0f5; /* Light Pink Page Background */
+    color: #1e3a5f;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Centers the entire page neatly */
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: #e3f2fd; /* Light Blue Box */
+    color: #0d47a1;
+    padding: 20px 30px;
+    border: 1px solid #bbdefb;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.site-header h1 {
+    font-size: 26px;
+}
+
+.site-header p {
+    font-size: 14px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.main-nav a:hover {
+    color: #c2185b;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #e3f2fd; /* Light Blue Box */
+    padding: 30px;
+    border: 1px solid #bbdefb;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    color: #0d47a1;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+    color: #2c4a6e;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #1565c0;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.hero-button:hover {
+    background-color: #c2185b;
+}
+
+/* Content Sections */
+.content-section {
+    background-color: #e3f2fd; /* Light Blue Box */
+    padding: 30px;
+    border: 1px solid #bbdefb;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.content-section h2 {
+    color: #0d47a1;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    margin-bottom: 20px;
+    color: #3a5a80;
+}
+
+/* Equal-Width 3-Column Course Cards */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.course-card {
+    background-color: #bbdefb; /* Slightly Deeper Light Blue for Inner Cards */
+    border: 1px solid #90caf9;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.course-card:hover {
+    background-color: #fce4ec; /* Soft Pink Hover */
+    transform: translateY(-4px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category {
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff0f5;
+    color: #c2185b;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.card-content h3 {
+    margin-bottom: 8px;
+    color: #0d47a1;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #2c4a6e;
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+.card-link {
+    color: #1565c0;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.card-link:hover {
+    color: #c2185b;
+    text-decoration: underline;
+}
+
+/* Diagram Box (Matches Course Card Size) */
+.diagram-box {
+    margin: 25px auto 0 auto;
+    max-width: 315px;
+    background-color: #bbdefb;
+    border: 1px solid #90caf9;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+}
+
+.diagram-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.diagram-box figcaption {
+    font-size: 13px;
+    color: #2c4a6e;
+    margin-top: 10px;
+}
+
+/* Study Materials List */
+.resource-list {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.resource-list li {
+    margin-bottom: 10px;
+}
+
+.resource-list a {
+    color: #1565c0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resource-list a:hover {
+    color: #c2185b;
+    text-decoration: underline;
+}
+
+/* Media Section */
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+.media-item h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #0d47a1;
+}
+
+video, audio {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #e3f2fd; /* Light Blue Box */
+    color: #0d47a1;
+    border: 1px solid #bbdefb;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+/* Responsive Mobile View */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .course-container,
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+}
